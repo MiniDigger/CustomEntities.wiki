@@ -3,4 +3,4 @@
 Click each component to find out more about it!
 
 
-* todo
+* component name: short one line explanation
