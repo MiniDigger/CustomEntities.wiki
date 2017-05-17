@@ -1,6 +1,6 @@
 The PositionComponent contains the entities position:
 
-* World
+* org.bukkit.World
 * x
 * y
 * z
