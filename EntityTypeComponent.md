@@ -1,3 +1,3 @@
-Determines the entity's type:
+Determines the entities type:
 
 * type: org.bukkit.entity.EntityType
