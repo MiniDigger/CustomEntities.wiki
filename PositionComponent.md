@@ -1,4 +1,4 @@
-The PositionComponent contains the entity's position:
+Represents the position of an entity:  
 
 * world: org.bukkit.World
 * x: double
