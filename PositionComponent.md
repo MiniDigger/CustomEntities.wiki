@@ -1,8 +1,8 @@
 The PositionComponent contains the entities position:
 
-* org.bukkit.World
-* x
-* y
-* z
-* yaw
-* pitch
+* world: org.bukkit.World
+* x: double
+* y: double
+* z: double
+* yaw: float
+* pitch: float
