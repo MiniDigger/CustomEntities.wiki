@@ -3,5 +3,4 @@
 * [[Home|home]]
 * [[Minimal Component Set|Minimal-Component-Set]]
 * [[Components|Components]]
-    * [[PositionComponent|PositionComponent]]
-    * [[EntityTypeComponent|EntityTypeComponent]]
+    * [[EntityBaseComponent|EntityBaseComponent]]
